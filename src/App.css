@@ -1,0 +1,33 @@
+.spaceship {
+  width: 150%;
+  text-align: center;
+  margin-left: 100%;
+
+  .mainProject {
+    font-weight: 700;
+    text-align: center;
+    max-width: 100%;
+    margin-left: 20%;
+    margin-bottom: 5%;
+  }
+
+  .languageUsed {
+    font-weight: 700;
+    text-align: center;
+    max-width: 100%;
+    margin-left: 30%;
+  }
+  .para{
+    font-weight: 500;
+    text-align: center;
+    margin-left: 30%;
+  }
+}
+
+body {
+  background-color: #0b1020;
+  color: #e8ebff;
+  font-family: system-ui, sans-serif;
+  width: 100%;
+  text-align: center;
+}
